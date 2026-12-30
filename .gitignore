@@ -1,0 +1,7 @@
+out/
+node_modules/
+test-physics.mjs
+decode-shots.mjs
+analyze-log.mjs
+inspect-log.mjs
+*.b64
